@@ -115,7 +115,7 @@ objects:
       type: Git
     strategy:
       dockerStrategy:
-        dockerfilePath: openshift/docker/Dockerfile
+        dockerfilePath: Dockerfile
         env:
         - name: EGO_SECRET_KEY
           valueFrom:

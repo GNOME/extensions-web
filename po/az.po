@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extensions-web master\n"
 "Report-Msgid-Bugs-To: ykonotopov@gnome.org\n"
 "POT-Creation-Date: 2026-08-18 18:51+0000\n"
-"PO-Revision-Date: 2026-10-29 15:41+0400\n"
+"PO-Revision-Date: 2026-11-23 11:16+0400\n"
 "Last-Translator: \n"
 "Language-Team: Azerbaijani <Azerbaijani>\n"
 "Language: az\n"
@@ -538,6 +538,9 @@ msgid ""
 "href=\"%(url)s\">gjs.guide</a> for directions on creating an extension and "
 "preparing it for upload."
 msgstr ""
+"Bu, ilk uzantınızdırsa, uzantı yaratmaq və onu yükləməyə hazırlamaq barədə "
+"təlimatlar üçün <a href=\"%(url)s\">gjs.guide</a> ünvanındakı sənədləşməyə "
+"baxın."
 
 #: sweettooth/extensions/templates/extensions/upload.html:29
 #: extensions-web-domain-django:1
@@ -546,6 +549,8 @@ msgid ""
 "Extensions distributed via this website are subject to the <a "
 "href=\"%(url)s\">Code of Conduct</a>."
 msgstr ""
+"Bu veb sayt vasitəsilə paylanan uzantılar <a href=\"%(url)s\">Davranış "
+"kodeksinə</a> tabedir."
 
 #: sweettooth/extensions/templates/extensions/upload.html:34
 #: extensions-web-domain-django:1
@@ -554,6 +559,8 @@ msgid ""
 "Extensions that violate the <a href=\"%(url)s\">Code of Conduct</a> will be "
 "removed from this website."
 msgstr ""
+"<a href=\"%(url)s\">Dacranış kodeksini</a> pozan artırmalar bu veb saytdan "
+"yığışdırılacaq."
 
 #: sweettooth/extensions/templates/extensions/upload.html:41
 #: extensions-web-domain-django:1
@@ -561,6 +568,8 @@ msgid ""
 "Before uploading, you can run the Shexli static analyzer locally to catch "
 "common packaging and review issues early."
 msgstr ""
+"Yükləməzdən əvvəl ümumi qablaşdırmanı tutmaq və problemləri erkən nəzərdən "
+"keçirmək üçün Shexli statik analizatorunu lokal olaraq işə sala bilərsiniz."
 
 #: sweettooth/extensions/templates/extensions/upload.html:50
 #: extensions-web-domain-django:1
@@ -638,22 +647,28 @@ msgid_plural ""
 "    Shexli found %(count)s issues that may need reviewer attention.\n"
 "    "
 msgstr[0] ""
+"\n"
+"    Shexli rəyçinin diqqətini tələb edə biləcək 1 problem tapdı.\n"
+"    "
 msgstr[1] ""
+"\n"
+"    Shexli rəyçinin diqqətini tələb edə biləcək %(count)s problem tapdı.\n"
+"    "
 
 #: sweettooth/review/templates/review/review.html:151
 #: extensions-web-domain-django:1
 msgid "Shexli did not find any issues."
-msgstr ""
+msgstr "Shexli heç bir problem tapmadı."
 
 #: sweettooth/review/templates/review/review.html:154
 #: extensions-web-domain-django:1
 msgid "Shexli could not analyze this version."
-msgstr ""
+msgstr "Shexli bu versiyanı analiz edə bilmədi."
 
 #: sweettooth/review/templates/review/review.html:156
 #: extensions-web-domain-django:1
 msgid "Shexli has not produced a result yet."
-msgstr ""
+msgstr "Shexli hələ bir nəticə çıxarmayıb."
 
 #: sweettooth/review/templates/review/review.html:73
 #: extensions-web-domain-django:1
@@ -661,6 +676,8 @@ msgid ""
 "You can upload the next version by the <a href='https://extensions.gnome.org/"
 "upload/'>same form</a> you've posted this version."
 msgstr ""
+"Növbəti versiyanı bu versiyanı paylaşdığınız <a href='https://"
+"extensions.gnome.org/upload/'>eyni forma</a> ilə yükləyə bilərsiniz."
 
 #: sweettooth/review/templates/review/review.html:76
 #: extensions-web-domain-django:1
@@ -668,6 +685,7 @@ msgid ""
 "You can change the extension icon by clicking on the icon in your extension "
 "page."
 msgstr ""
+"Uzantı səhifəsindəki ikona klikləməklə uzantı ikonunu dəyişə bilərsiniz."
 
 #: sweettooth/review/templates/review/review.html:79
 #: extensions-web-domain-django:1
@@ -675,6 +693,8 @@ msgid ""
 "In case you want to inactivate an approved version, click on inactivate link "
 "in your extension page."
 msgstr ""
+"Təsdiqlənmiş versiyanı deaktiv etmək istəsəniz, uzantı səhifəsindəki "
+"\"deaktiv et\" keçidinə klikləyin."
 
 #: sweettooth/review/templates/review/review.html:82
 #: extensions-web-domain-django:1
@@ -682,6 +702,8 @@ msgid ""
 "You can find developer guides in <a href='https://gjs.guide/"
 "extensions/'>gjs.guide</a>."
 msgstr ""
+"Tərtibatçı bələdçilərini <a href='https://gjs.guide/extensions/'>gjs.guide</"
+"a> ünvanında tapa bilərsiniz."
 
 #: sweettooth/review/templates/review/review.html:85
 #: extensions-web-domain-django:1
@@ -689,10 +711,13 @@ msgid ""
 "If you need any help with your extension, you can ask us on <a href='https://"
 "matrix.to/#/#extensions:gnome.org'>GNOME Matrix Channel</a>."
 msgstr ""
+"Uzantı ilə bağlı hər hansı yardıma ehtiyacınız olarsa, <a href='https://"
+"matrix.to/#/#extensions:gnome.org'>GNOME Matrix Kanalında</a> bizə müraciət "
+"edə bilərsiniz."
 
 #: sweettooth/templates/base.html:16 extensions-web-domain-django:1
 msgid "Latest extensions in GNOME Shell Extensions"
-msgstr ""
+msgstr "GNOME Shell uzantılarındakı ən son uzantılar"
 
 #: sweettooth/templates/base.html:17 sweettooth/templates/base.html:50
 #: extensions-web-domain-django:1
@@ -705,7 +730,7 @@ msgstr "Tərtibatçı bələdçisi"
 
 #: sweettooth/templates/maintenance.html:5 extensions-web-domain-django:1
 msgid "The website is under maintenance. Please retry in a few minutes."
-msgstr ""
+msgstr "Veb sayt texniki xidmətdədir. Bir neçə dəqiqə sonra yenidən cəhd edin."
 
 #: sweettooth/templates/usermenu.html:10 extensions-web-domain-django:1
 msgid "Log out"
@@ -725,19 +750,24 @@ msgid ""
 "Shell integration that consists of two parts: browser extension and native "
 "host messaging application"
 msgstr ""
+"Bu saytdan istifadə edərək GNOME Shell uzantılarını idarə etmək üçün iki "
+"hissədən — səyyah uzantısından və yerli host mesajlaşma tətbiqindən ibarət "
+"olan GNOME Shell inteqrasiyasını quraşdırmalısınız"
 
 #: sweettooth/static/js/extensions.js:111 extensions-web-domain-djangojs:1
 msgid "Install GNOME Shell integration browser extension"
-msgstr ""
+msgstr "GNOME Shell inteqrasiyası səyyah uzantısını quraşdırın"
 
 #: sweettooth/static/js/extensions.js:112 extensions-web-domain-djangojs:1
 msgid "Click here to install browser extension"
-msgstr "Brauzer uzantısını quraşdırmaq üçün bura klikləyin"
+msgstr "Səyyah uzantısını quraşdırmaq üçün bura klikləyin"
 
 #: sweettooth/static/js/extensions.js:114 extensions-web-domain-djangojs:1
 #, javascript-format
 msgid "See %swiki page%s for native host connector installation instructions"
 msgstr ""
+"Yerli host birləşdiricisinin quraşdırılması təlimatları üçün %sviki "
+"səhifəsinə%s baxın"
 
 #: sweettooth/static/js/extensions.js:123 extensions-web-domain-djangojs:1
 msgid ""
@@ -745,10 +775,13 @@ msgid ""
 "the interface may be disabled. See <a href=\"/about/#no-detection\">our "
 "troubleshooting entry</a> for more information."
 msgstr ""
+"Biz bu sistemdə GNOME-un işləyən nüsxəsini aşkar edə bilmirik, ona görə də "
+"araüzün bəzi hissələri deaktiv edilə bilər. Ətraflı məlumat üçün <a href=\"/"
+"about/#no-detection\">problem aşkarlanması jurnal qeydimizə</a> baxın."
 
 #: sweettooth/static/js/extensions.js:136 extensions-web-domain-djangojs:1
 msgid "GNOME Shell Extensions cannot list your installed extensions."
-msgstr ""
+msgstr "GNOME Shell uzantıları quraşdırılmış uzantılarınızı siyahılaya bilmir."
 
 #: sweettooth/static/js/fsui.js:125 extensions-web-domain-djangojs:1
 msgid "Compatible with"

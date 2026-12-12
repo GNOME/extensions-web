@@ -3,69 +3,61 @@
 # This file is distributed under the same license as the extensions-web package.
 # Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2019, 2022-2023.
 # Andika Triwidada <andika@gmail.com>, 2019, 2023.
+# Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: extensions-web master\n"
 "Report-Msgid-Bugs-To: ykonotopov@gnome.org\n"
-"POT-Creation-Date: 2023-11-18 08:46+0000\n"
-"PO-Revision-Date: 2023-11-21 14:18+0700\n"
-"Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
+"POT-Creation-Date: 2026-08-18 18:51+0000\n"
+"PO-Revision-Date: 2026-11-12 03:02+0000\n"
+"Last-Translator: Herpiko Dwi Aguno <herpiko@gmail.com>\n"
 "Language-Team: Indonesian <gnome-l10n-id@googlegroups.com>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.1\n"
+"X-Generator: pelokalan.blankon.id\n"
 
-#: sweettooth/auth/forms.py:102 sweettooth/auth/serializers.py:62
-#: extensions-web-domain-django:1
-msgid "You should not use email as username"
-msgstr "Anda tidak boleh memakai surel sebagai nama pengguna"
-
-#: sweettooth/auth/forms.py:105 extensions-web-domain-django:1
-msgid "Your username contains forbidden words"
-msgstr "Nama pengguna Anda mengandung kata-kata terlarang"
-
-#: sweettooth/auth/forms.py:137 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:123 extensions-web-domain-django:1
 msgid "You cannot change your email more than once every 7 days"
 msgstr "Anda tidak dapat mengubah surel Anda lebih dari sekali setiap 7 hari"
 
-#: sweettooth/auth/forms.py:171 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:157 extensions-web-domain-django:1
 msgid "Your display name contains forbidden words"
 msgstr "Nama tampilan Anda mengandung kata-kata terlarang"
 
-#: sweettooth/auth/forms.py:215 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:201 extensions-web-domain-django:1
 msgid "Delete my account"
 msgstr "Hapus akun saya"
 
-#: sweettooth/auth/forms.py:216 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:202 extensions-web-domain-django:1
 msgid "Your account will be deleted in 7 days"
 msgstr "Akun Anda akan dihapus dalam 7 hari"
 
-#: sweettooth/auth/forms.py:218 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:204 extensions-web-domain-django:1
 msgid "No"
 msgstr "Tidak"
 
-#: sweettooth/auth/forms.py:218 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:204 extensions-web-domain-django:1
 msgid "Yes"
 msgstr "Ya"
 
-#: sweettooth/auth/forms.py:222 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:208 extensions-web-domain-django:1
 msgid "Current password"
 msgstr "Kata sandi saat ini"
 
-#: sweettooth/auth/forms.py:223 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:209 extensions-web-domain-django:1
 msgid "You don't need to specify a password to cancel account removal"
 msgstr ""
 "Anda tidak perlu menentukan kata sandi untuk membatalkan penghapusan akun"
 
-#: sweettooth/auth/forms.py:44 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:31 extensions-web-domain-django:1
 msgid "Username or email"
 msgstr "Nama pengguna atau surel"
 
-#: sweettooth/auth/forms.py:52 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:39 extensions-web-domain-django:1
 #, python-format
 msgid ""
 "You have multiple accounts registered using single email. You can log in "
@@ -76,27 +68,36 @@ msgstr ""
 "log masuk memakai nama pengguna Anda atau Anda dapat meminta penghapusan "
 "atas akun duplikat memakai GNOME Gitlab (%(url)s)."
 
-#: sweettooth/auth/forms.py:83 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:70 extensions-web-domain-django:1
 msgid "Username"
 msgstr "Nama pengguna"
 
-#: sweettooth/auth/forms.py:87 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:74 extensions-web-domain-django:1
 msgid "Required. 30 characters or fewer. Letters, digits and @/./+/-/_ only."
 msgstr "Wajib. 30 karakter atau kurang. Hanya huruf, angka, dan @/./+/-/_."
 
-#: sweettooth/auth/forms.py:91 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:78 extensions-web-domain-django:1
 msgid "This value may contain only letters, numbers and @/./+/-/_ characters."
 msgstr "Nilai ini hanya boleh berisi huruf, angka dan karakter @/./+/-/_."
 
-#: sweettooth/auth/forms.py:95 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:82 extensions-web-domain-django:1
 msgid "Email"
 msgstr "Surel"
 
-#: sweettooth/auth/serializers.py:50 extensions-web-domain-django:1
+#: sweettooth/auth/forms.py:89 sweettooth/auth/serializers.py:54
+#: extensions-web-domain-django:1
+msgid "You should not use email as username"
+msgstr "Anda tidak boleh memakai surel sebagai nama pengguna"
+
+#: sweettooth/auth/forms.py:92 extensions-web-domain-django:1
+msgid "Your username contains forbidden words"
+msgstr "Nama pengguna Anda mengandung kata-kata terlarang"
+
+#: sweettooth/auth/serializers.py:42 extensions-web-domain-django:1
 msgid "This email is already registered"
 msgstr "Surel ini sudah terdaftar"
 
-#: sweettooth/auth/serializers.py:56 extensions-web-domain-django:1
+#: sweettooth/auth/serializers.py:48 extensions-web-domain-django:1
 msgid "This username is already registered"
 msgstr "Nama pengguna ini sudah terdaftar"
 
@@ -260,37 +261,37 @@ msgstr "Tambahkan milik Anda"
 msgid "Installed extensions"
 msgstr "Ekstensi terpasang"
 
-#: sweettooth/extensions/models.py:137 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:127 extensions-web-domain-django:1
 msgid "You must define `shell-version` key in metadata.json"
 msgstr "Anda harus menentukan kunci `shell-version` di metadata.json"
 
-#: sweettooth/extensions/models.py:202 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:192 extensions-web-domain-django:1
 #, python-format
 msgid "Unsupported donation type: %s"
 msgstr "Jenis donasi tidak didukung: %s"
 
-#: sweettooth/extensions/models.py:207 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:197 extensions-web-domain-django:1
 #, python-format
 msgid "You can not specify more than 3 values for donation type \"%s\""
 msgstr ""
 "Anda tidak dapat menentukan lebih dari 3 nilai untuk jenis donasi \"%s\""
 
-#: sweettooth/extensions/models.py:213 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:203 extensions-web-domain-django:1
 #, python-format
 msgid "At least one value must be specified for donation type \"%s\""
 msgstr "Setidaknya satu nilai harus ditentukan untuk jenis donasi \"%s\""
 
-#: sweettooth/extensions/models.py:220 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:210 extensions-web-domain-django:1
 #, python-format
 msgid "Value type must be string or list of strings for donation type \"%s\""
 msgstr ""
 "Jenis nilai harus berupa string atau daftar string untuk jenis donasi \"%s\""
 
-#: sweettooth/extensions/models.py:474 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:471 extensions-web-domain-django:1
 msgid "Version name cannot be just spaces or dots."
 msgstr "Nama versi tidak boleh hanya berupa spasi atau titik."
 
-#: sweettooth/extensions/models.py:480 extensions-web-domain-django:1
+#: sweettooth/extensions/models.py:477 extensions-web-domain-django:1
 msgid ""
 "Only alphanumeric characters (eng), spaces, and dots are allowed for version "
 "name."
@@ -298,27 +299,7 @@ msgstr ""
 "Hanya karakter alfanumerik (eng), spasi, dan titik yang diperbolehkan untuk "
 "nama versi."
 
-#: sweettooth/extensions/serializers.py:105 extensions-web-domain-django:1
-msgid ""
-"I agree that a staff of extensions.gnome.org website may remove, modify or "
-"reassign maintainership of the extension uploaded by me"
-msgstr ""
-"Saya setuju bahwa staf situs web extensions.gnome.org dapat menghapus, "
-"memodifikasi, atau menetapkan ulang pengelolaan ekstensi yang saya unggah"
-
-#: sweettooth/extensions/serializers.py:115 extensions-web-domain-django:1
-msgid "The `uuid` field is missing in `metadata.json`"
-msgstr "Kolom `uuid` tidak ada di `metadata.json`"
-
-#: sweettooth/extensions/serializers.py:155 extensions-web-domain-django:1
-msgid "An extension with that UUID has already been added"
-msgstr "Ekstensi dengan UUID tersebut telah ditambahkan"
-
-#: sweettooth/extensions/serializers.py:89 extensions-web-domain-django:1
-msgid "You must agree with the extensions.gnome.org terms of service"
-msgstr "Anda harus menyetujui persyaratan layanan extensions.gnome.org"
-
-#: sweettooth/extensions/serializers.py:96 extensions-web-domain-django:1
+#: sweettooth/extensions/serializers.py:101 extensions-web-domain-django:1
 msgid ""
 "By uploading this extension I agree and verify that in any controversial "
 "case regarding the compatibility of extension's license with the GNOME "
@@ -330,6 +311,34 @@ msgstr ""
 "lisensi GNOME Shell, ekstensi yang saya unggah dapat digunakan oleh pengguna "
 "GNOME Shell mana pun berdasarkan ketentuan lisensi yang digunakan oleh GNOME "
 "Shell"
+
+#: sweettooth/extensions/serializers.py:110 extensions-web-domain-django:1
+msgid ""
+"I agree that a staff of extensions.gnome.org website may remove, modify or "
+"reassign maintainership of the extension uploaded by me"
+msgstr ""
+"Saya setuju bahwa staf situs web extensions.gnome.org dapat menghapus, "
+"memodifikasi, atau menetapkan ulang pengelolaan ekstensi yang saya unggah"
+
+#: sweettooth/extensions/serializers.py:120 extensions-web-domain-django:1
+msgid "The `uuid` field is missing in `metadata.json`"
+msgstr "Tempat nilai `uuid` tidak ada di `metadata.json`"
+
+#: sweettooth/extensions/serializers.py:126 extensions-web-domain-django:1
+msgid "The `url` field is missing in `metadata.json`"
+msgstr "Tempat nilai `url` hilang di `metadata.json`"
+
+#: sweettooth/extensions/serializers.py:164 extensions-web-domain-django:1
+msgid "An extension with that UUID has already been added"
+msgstr "Ekstensi dengan UUID tersebut telah ditambahkan"
+
+#: sweettooth/extensions/serializers.py:180 extensions-web-domain-django:1
+msgid "The `version-name` field in `metadata.json` must be a string"
+msgstr "Tempat nilai `version-name` di `metadata.json` harus berupa string"
+
+#: sweettooth/extensions/serializers.py:94 extensions-web-domain-django:1
+msgid "You must agree with the extensions.gnome.org terms of service"
+msgstr "Anda harus menyetujui persyaratan layanan extensions.gnome.org"
 
 #: sweettooth/extensions/templates/extensions/away.html:10
 #: extensions-web-domain-django:1
@@ -498,12 +507,7 @@ msgstr "Ekstensi Terpasang"
 msgid "Shell settings"
 msgstr "Pengaturan shell"
 
-#: sweettooth/extensions/templates/extensions/upload.html:14
-#: extensions-web-domain-django:1
-msgid "Upload extension"
-msgstr "Unggah ekstensi"
-
-#: sweettooth/extensions/templates/extensions/upload.html:17
+#: sweettooth/extensions/templates/extensions/upload.html:12
 #: extensions-web-domain-django:1
 msgid ""
 "Upload your extension Zip file to submit it for review. Later versions can "
@@ -514,7 +518,7 @@ msgstr ""
 "yang lebih baru dapat diunggah menggunakan form yang sama. Setelah ekstensi "
 "Anda ditinjau, Anda akan diberitahu hasilnya melalui surel."
 
-#: sweettooth/extensions/templates/extensions/upload.html:22
+#: sweettooth/extensions/templates/extensions/upload.html:17
 #: extensions-web-domain-django:1
 #, python-format
 msgid ""
@@ -524,7 +528,7 @@ msgstr ""
 "Silakan lihat <a href=\"%(url)s\">Pedoman Peninjauan</a> untuk mempelajari "
 "apa saja yang diperlukan untuk mendapatkan persetujuan."
 
-#: sweettooth/extensions/templates/extensions/upload.html:27
+#: sweettooth/extensions/templates/extensions/upload.html:22
 #: extensions-web-domain-django:1
 #, python-format
 msgid ""
@@ -535,6 +539,45 @@ msgstr ""
 "Jika ini adalah ekstensi pertama Anda, silakan lihat dokumentasi di <a "
 "href=\"%(url)s\">gjs.guide</a> untuk mengetahui petunjuk cara membuat "
 "ekstensi dan mempersiapkannya untuk diunggah."
+
+#: sweettooth/extensions/templates/extensions/upload.html:29
+#: extensions-web-domain-django:1
+#, python-format
+msgid ""
+"Extensions distributed via this website are subject to the <a "
+"href=\"%(url)s\">Code of Conduct</a>."
+msgstr ""
+"Ekstensi yang didistribusikan melalui situs web ini tunduk pada <a "
+"href=\"%(url)s\">Kode Etik</a>."
+
+#: sweettooth/extensions/templates/extensions/upload.html:34
+#: extensions-web-domain-django:1
+#, python-format
+msgid ""
+"Extensions that violate the <a href=\"%(url)s\">Code of Conduct</a> will be "
+"removed from this website."
+msgstr ""
+"Ekstensi yang melanggar <a href=\"%(url)s\">Kode Etik</a> akan dihapus dari "
+"situs web ini."
+
+#: sweettooth/extensions/templates/extensions/upload.html:41
+#: extensions-web-domain-django:1
+msgid ""
+"Before uploading, you can run the Shexli static analyzer locally to catch "
+"common packaging and review issues early."
+msgstr ""
+"Sebelum mengunggah, Anda dapat menjalankan analisis statis Shexli secara "
+"lokal untuk menangkap masalah pengemasan dan ulasan umum lebih awal."
+
+#: sweettooth/extensions/templates/extensions/upload.html:50
+#: extensions-web-domain-django:1
+msgid "Upload extension"
+msgstr "Unggah ekstensi"
+
+#: sweettooth/extensions/templates/extensions/upload.html:54
+#: extensions-web-domain-django:1
+msgid "Upload failed. Please try again."
+msgstr "Unggahan gagal. Silakan coba lagi."
 
 #: sweettooth/ratings/admin.py:11 extensions-web-domain-django:1
 msgid "Content"
@@ -584,15 +627,53 @@ msgstr "Kirim Komentar"
 msgid "Edit your comment"
 msgstr "Sunting komentar Anda"
 
+#: sweettooth/review/templates/review/review.html:101
+#: extensions-web-domain-django:1
+msgid "Shexli (experimental)"
+msgstr "Shexli (eksperimental)"
+
+#: sweettooth/review/templates/review/review.html:117
+#: extensions-web-domain-django:1
+#, python-format
+msgid ""
+"\n"
+"    Shexli found 1 issue that may need reviewer attention.\n"
+"    "
+msgid_plural ""
+"\n"
+"    Shexli found %(count)s issues that may need reviewer attention.\n"
+"    "
+msgstr[0] ""
+"\n"
+"    Shexli menemukan %(count)s masalah yang mungkin perlu perhatian "
+"pemeriksa.\n"
+"    "
+
+#: sweettooth/review/templates/review/review.html:151
+#: extensions-web-domain-django:1
+msgid "Shexli did not find any issues."
+msgstr "Shexli tidak menemukan masalah apapun."
+
+#: sweettooth/review/templates/review/review.html:154
+#: extensions-web-domain-django:1
+msgid "Shexli could not analyze this version."
+msgstr "Shexli tidak dapat menganalisis versi ini."
+
+#: sweettooth/review/templates/review/review.html:156
+#: extensions-web-domain-django:1
+msgid "Shexli has not produced a result yet."
+msgstr "Shexli belum membuahkan hasil."
+
 #: sweettooth/review/templates/review/review.html:73
 #: extensions-web-domain-django:1
 msgid ""
-"You can upload the next version by the <a href='https://extensions.gnome.org/"
-"upload/'>same form</a> you've posted this version."
+"You can upload the next version by the <a "
+"href='https://extensions.gnome.org/upload/'>same form</a> you've posted this "
+"version."
 msgstr ""
-"Anda dapat mengunggah versi berikutnya dengan <a href='https://extensions."
-"gnome.org/upload/'>formulir yang sama</a> dengan yang telah Anda posting "
-"versi ini."
+"Anda dapat mengunggah versi berikutnya dengan <a "
+"href='https://extensions.gnome.org/upload/'>formulir yang sama</a> dengan "
+"yang telah Anda posting versi ini."
 
 #: sweettooth/review/templates/review/review.html:76
 #: extensions-web-domain-django:1
@@ -615,17 +696,17 @@ msgstr ""
 #: sweettooth/review/templates/review/review.html:82
 #: extensions-web-domain-django:1
 msgid ""
-"You can find developer guides in <a href='https://gjs.guide/extensions/'>gjs."
-"guide</a>."
+"You can find developer guides in <a "
+"href='https://gjs.guide/extensions/'>gjs.guide</a>."
 msgstr ""
-"Anda dapat menemukan panduan pengembang di <a href='https://gjs.guide/"
-"extensions/'>gjs.guide</a>."
+"Anda dapat menemukan panduan pengembang di <a "
+"href='https://gjs.guide/extensions/'>gjs.guide</a>."
 
 #: sweettooth/review/templates/review/review.html:85
 #: extensions-web-domain-django:1
 msgid ""
-"If you need any help with your extension, you can ask us on <a href='https://"
-"matrix.to/#/#extensions:gnome.org'>GNOME Matrix Channel</a>."
+"If you need any help with your extension, you can ask us on <a "
+"href='https://matrix.to/#/#extensions:gnome.org'>GNOME Matrix Channel</a>."
 msgstr ""
 "Jika Anda memerlukan bantuan dengan ekstensi Anda, Anda dapat bertanya "
 "kepada kami di <a href='https://matrix.to/#/#extensions:gnome.org'>Kanal "
@@ -644,17 +725,22 @@ msgstr "Ekstensi GNOME Shell"
 msgid "Developers Guide"
 msgstr "Panduan Pengembang"
 
-#: sweettooth/templates/usermenu.html:5 extensions-web-domain-django:1
+#: sweettooth/templates/maintenance.html:5 extensions-web-domain-django:1
+msgid "The website is under maintenance. Please retry in a few minutes."
+msgstr ""
+"Situs web sedang dalam pemeliharaan. Silakan ulangi dalam beberapa menit."
+
+#: sweettooth/templates/usermenu.html:10 extensions-web-domain-django:1
+msgid "Log out"
+msgstr "Keluar"
+
+#: sweettooth/templates/usermenu.html:8 extensions-web-domain-django:1
 msgid "User Profile"
 msgstr "Profil Pengguna"
 
-#: sweettooth/templates/usermenu.html:6 extensions-web-domain-django:1
+#: sweettooth/templates/usermenu.html:9 extensions-web-domain-django:1
 msgid "User Settings"
 msgstr "Pengaturan Pengguna"
-
-#: sweettooth/templates/usermenu.html:7 extensions-web-domain-django:1
-msgid "Log out"
-msgstr "Keluar"
 
 #: sweettooth/static/js/extensions.js:110 extensions-web-domain-djangojs:1
 msgid ""
@@ -686,9 +772,9 @@ msgid ""
 "troubleshooting entry</a> for more information."
 msgstr ""
 "Kami tidak dapat mendeteksi salinan GNOME yang berjalan pada sistem ini, "
-"sehingga beberapa bagian antarmuka mungkin dinonaktifkan. Lihat <a href=\"/"
-"about/#no-detection\">entri pemecahan masalah kami</a> untuk informasi lebih "
-"lanjut."
+"sehingga beberapa bagian antarmuka mungkin dinonaktifkan. Lihat <a "
+"href=\"/about/#no-detection\">entri pemecahan masalah kami</a> untuk "
+"informasi lebih lanjut."
 
 #: sweettooth/static/js/extensions.js:136 extensions-web-domain-djangojs:1
 msgid "GNOME Shell Extensions cannot list your installed extensions."
