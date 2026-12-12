@@ -565,6 +565,10 @@ def should_auto_approve(version: models.ExtensionVersion):
         stack.enter_context(old_zipfile)
         stack.enter_context(new_zipfile)
 
+        infolist = new_zipfile.infolist()
+        if len({i.filename for i in infolist}) != len(infolist):
+            return False
+
         changeset = get_file_changeset(old_zipfile, new_zipfile)
         return should_auto_approve_changeset(changeset)
 
