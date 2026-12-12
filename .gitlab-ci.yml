@@ -1,3 +1,7 @@
+include:
+  - project: 'Infrastructure/openshift-images/ci-templates'
+    file: '/buildah.yml'
+
 variables:
   FF_NETWORK_PER_BUILD: 'true'
   PYTHON_VERSION: '3.12'
@@ -142,70 +146,26 @@ security (pip-audit):
   script:
     - pip-audit -r requirements.txt
 
-.build image:
-  image: quay.io/buildah/stable:latest
-  variables:
-    STORAGE_DRIVER: vfs
-    BUILDAH_ISOLATION: chroot
-  retry: 2
+extensions:
+  extends:
+    - .buildah
   tags:
     - aarch64
-  script:
-    - >-
-      buildah bud
-      --build-arg PYTHON_VERSION="${PYTHON_VERSION}"
-      -t quay.io/gnome_infrastructure/extensions:aarch64-latest
-      -f openshift/docker/Dockerfile
-
-build image:
-  extends:
-    - .build image
-  stage: build
-  rules:
-    - if: $CI_COMMIT_BRANCH != "deploy"
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
-  needs: []
-
-build and deploy:
-  extends:
-    - .build image
-  stage: deploy
+  variables:
+    OCI_IMAGE_TAG: aarch64-latest
   rules:
     - if: $CI_COMMIT_BRANCH == "deploy"
-  script:
-    - !reference [.build image, script]
-    - buildah login -u ${OCI_REGISTRY_USER} -p ${OCI_REGISTRY_PASSWORD} quay.io
-    - buildah push quay.io/gnome_infrastructure/extensions:aarch64-latest
   needs:
     - check migrations
     - test collectstatic
 
-.build nginx image:
+extensions nginx:
   extends:
-    - .build image
-  script:
-    - >-
-      buildah bud
-      --platform linux/arm64
-      -t quay.io/gnome_infrastructure/extensions:nginx
-      -f openshift/docker/Dockerfile.nginx
-
-build nginx image:
-  extends:
-    - .build nginx image
-  stage: build
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - extensions
+  variables:
+    OCI_IMAGE_NAME: extensions
+    OCI_IMAGE_TAG: nginx
+  # The template always builds ./Dockerfile from the repository root.
+  before_script:
+    - cp openshift/docker/Dockerfile.nginx Dockerfile
   needs: []
-
-build and deploy nginx:
-  extends:
-    - .build nginx image
-  stage: deploy
-  rules:
-    - if: $CI_COMMIT_BRANCH == "deploy"
-  script:
-    - !reference [.build nginx image, script]
-    - buildah login -u ${OCI_REGISTRY_USER} -p ${OCI_REGISTRY_PASSWORD} quay.io
-    - buildah push quay.io/gnome_infrastructure/extensions:nginx
