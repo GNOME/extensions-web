@@ -297,6 +297,16 @@ class ParseZipfileTest(BasicUserTestCase, TestCase):
             ):
                 models.parse_zipfile_metadata(f)
 
+    def test_duplicate_zip_entries(self):
+        with get_test_zipfile("SimpleExtension", add_extension_js="evil();") as f:
+            with ZipFile(f, "a") as zf:
+                zf.writestr("extension.js", b"benign();")
+            f.seek(0)
+            with self.assertRaisesMessage(
+                models.InvalidExtensionData, "Zip file contains duplicate entries"
+            ):
+                models.parse_zipfile_metadata(f)
+
 
 class ReplaceMetadataTest(BasicUserTestCase, TestCase):
     @override_settings(MEDIA_ROOT=tempfile.gettempdir())

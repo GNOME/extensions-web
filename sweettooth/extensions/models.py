@@ -421,6 +421,10 @@ def parse_zipfile_metadata(uploaded_file):
             if zipfile.testzip() is not None:
                 raise InvalidExtensionData("Invalid zip file")
 
+            filenames = [i.filename for i in zipfile.infolist()]
+            if len(filenames) != len(set(filenames)):
+                raise InvalidExtensionData("Zip file contains duplicate entries")
+
             total_uncompressed = sum(i.file_size for i in zipfile.infolist())
             if total_uncompressed > 5 * 1024 * 1024:  # 5 MB
                 raise InvalidExtensionData("Zip file is too large")

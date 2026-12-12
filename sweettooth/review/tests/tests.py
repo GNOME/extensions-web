@@ -1,6 +1,6 @@
 # SPDX-License-Identifer: AGPL-3.0-or-later
 
-from zipfile import BadZipFile
+from zipfile import BadZipFile, ZipFile
 
 from django.core.files.base import ContentFile, File
 from django.test import RequestFactory, TestCase
@@ -151,6 +151,36 @@ class TestAutoApproveLogic(BasicUserTestCase, TestCase):
             status=models.STATUS_UNREVIEWED,
         )
         self.assertFalse(should_auto_approve(version))
+
+    def test_auto_approve_rejects_duplicate_zip_entries(self):
+        metadata = {
+            "uuid": "dup-test@example.com",
+            "name": "Test Metadata",
+            "shell-version": ["42"],
+        }
+        v1_zip = get_test_zipfile("SimpleExtension", add_extension_js="clean();")
+        extension: models.Extension = models.Extension.objects.create_from_metadata(
+            metadata, creator=self.user
+        )
+        models.ExtensionVersion.objects.create(
+            extension=extension,
+            metadata=metadata,
+            source=File(v1_zip, "version1.zip"),
+            status=models.STATUS_ACTIVE,
+        )
+
+        dup_zip = get_test_zipfile("SimpleExtension", add_extension_js="evil();")
+        with ZipFile(dup_zip, "a") as zf:
+            zf.writestr("extension.js", b"clean();")
+        dup_zip.seek(0)
+
+        v2 = models.ExtensionVersion.objects.create(
+            extension=extension,
+            metadata=metadata,
+            source=File(dup_zip, "version2.zip"),
+            status=models.STATUS_UNREVIEWED,
+        )
+        self.assertFalse(should_auto_approve(v2))
 
 
 class TestAutoRejectLogic(BasicUserTestCase, TestCase):
