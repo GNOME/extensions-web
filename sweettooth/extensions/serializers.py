@@ -1,7 +1,10 @@
 # SPDX-License-Identifer: AGPL-3.0-or-later
 
+from datetime import timedelta
+
 from django.core.exceptions import ValidationError
 from django.db import transaction
+from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
 from rest_framework import serializers
 
@@ -93,6 +96,11 @@ class ExtensionUploadSerializer(serializers.Serializer):
     TOS_VALIDATION_ERROR = _(
         "You must agree with the extensions.gnome.org terms of service"
     )
+    NEW_EXTENSION_TOO_FAST_ERROR = _(
+        "You can only upload one new extension a week until one of your"
+        " extensions is approved"
+    )
+    NEW_EXTENSION_INTERVAL = timedelta(days=7)
 
     source = serializers.FileField(required=True)
     shell_license_compliant = serializers.BooleanField(
@@ -144,6 +152,21 @@ class ExtensionUploadSerializer(serializers.Serializer):
 
         return value
 
+    def can_add_extension(self, user):
+        if user.is_superuser:
+            return True
+
+        if models.ExtensionVersion.objects.filter(
+            extension__creator=user,
+            status__in=(models.STATUS_ACTIVE, models.STATUS_INACTIVE),
+        ).exists():
+            return True
+
+        return not models.Extension.objects.filter(
+            creator=user,
+            created__gt=timezone.now() - self.NEW_EXTENSION_INTERVAL,
+        ).exists()
+
     def create(self, validated_data):
         if "user" not in validated_data:
             raise Exception("Serializer was called without passing `user` instance")
@@ -154,6 +177,11 @@ class ExtensionUploadSerializer(serializers.Serializer):
                     extension = models.Extension.objects.get(uuid=self.uuid)
                     extension.update_from_metadata(self.metadata)
                 except models.Extension.DoesNotExist:
+                    if not self.can_add_extension(validated_data["user"]):
+                        raise serializers.ValidationError(
+                            self.NEW_EXTENSION_TOO_FAST_ERROR
+                        )
+
                     extension = models.Extension(
                         creator=validated_data["user"], metadata=self.metadata
                     )
