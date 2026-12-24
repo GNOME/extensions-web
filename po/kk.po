@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extensions-web master\n"
 "Report-Msgid-Bugs-To: ykonotopov@gnome.org\n"
 "POT-Creation-Date: 2026-08-18 18:51+0000\n"
-"PO-Revision-Date: 2026-08-22 08:39+0500\n"
+"PO-Revision-Date: 2026-12-24 21:44+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <Kazakh>\n"
 "Language: kk\n"
@@ -28,7 +28,7 @@ msgstr "Көрсетілетін атыңызда тыйым салынған с
 
 #: sweettooth/auth/forms.py:201 extensions-web-domain-django:1
 msgid "Delete my account"
-msgstr "Менің тіркелгімді өшіру"
+msgstr "Тіркелгімді өшіру"
 
 #: sweettooth/auth/forms.py:202 extensions-web-domain-django:1
 msgid "Your account will be deleted in 7 days"
@@ -61,8 +61,8 @@ msgid ""
 "using your username or you can request removal of duplicate accounts using "
 "GNOME Gitlab (%(url)s)."
 msgstr ""
-"Бір электрондық поштамен бірнеше тіркелгі тіркелген. Сіз пайдаланушы атыңыз "
-"арқылы кіре аласыз немесе GNOME Gitlab (%(url)s) арқылы қайталанатын "
+"Бір электрондық пошта адресіне бірнеше тіркелгі тіркелген. Пайдаланушы "
+"атыңызбен кіре аласыз немесе GNOME GitLab (%(url)s) арқылы қайталанған "
 "тіркелгілерді өшіруді сұрай аласыз."
 
 #: sweettooth/auth/forms.py:70 extensions-web-domain-django:1
@@ -124,7 +124,7 @@ msgid ""
 "You account is scheduled for removal. You can cancel account removal in 7 "
 "days."
 msgstr ""
-"Тіркелгіңіз өшіруге жоспарланған. Сіз 7 күн ішінде тіркелгіні өшіруден бас "
+"Тіркелгіңізді өшіру жоспарланған. 7 күн ішінде тіркелгіні өшіруден бас "
 "тарта аласыз."
 
 #: sweettooth/auth/templates/profile/account-removal.html:9
@@ -183,13 +183,13 @@ msgstr "Тіркелгіңіз жоқ па?"
 #: sweettooth/auth/templates/registration/login.html:6
 #: extensions-web-domain-django:1
 msgid "User Login"
-msgstr "Пайдаланушының кіруі"
+msgstr "Жүйеге кіру"
 
 #: sweettooth/auth/templates/registration/password_reset_confirm.html:12
 #: sweettooth/auth/templates/registration/password_reset_form.html:12
 #: extensions-web-domain-django:1
 msgid "Reset your password"
-msgstr "Парольді тастау"
+msgstr "Парольді қалпына келтіру"
 
 #: sweettooth/auth/templates/registration/password_reset_confirm.html:15
 #: extensions-web-domain-django:1
@@ -197,12 +197,13 @@ msgid ""
 "The token for the password reset is incorrect. Please check your link and "
 "try again."
 msgstr ""
-"Парольді тастауға арналған токен қате. Сілтемені тексеріп, қайталап көріңіз."
+"Парольді қалпына келтіру токені жарамсыз. Сілтемені тексеріп, қайталап "
+"көріңіз."
 
 #: sweettooth/auth/templates/registration/password_reset_form.html:7
 #: extensions-web-domain-django:1
 msgid "Password reset"
-msgstr "Парольді тастау"
+msgstr "Парольді қалпына келтіру"
 
 #: sweettooth/auth/templates/registration/password_reset_form.html:8
 #: extensions-web-domain-django:1
@@ -239,7 +240,7 @@ msgstr "Пароль қате"
 
 #: sweettooth/auth/views.py:86 extensions-web-domain-django:1
 msgid "Restore email and reset password"
-msgstr "Электрондық поштаны қалпына келтіру және парольді тастау"
+msgstr "Электрондық поштаны және парольді қалпына келтіру"
 
 #: sweettooth/context_processors.py:10 extensions-web-domain-django:1
 msgid "About"
@@ -251,7 +252,7 @@ msgstr "Кеңейтулер"
 
 #: sweettooth/context_processors.py:8 extensions-web-domain-django:1
 msgid "Add yours"
-msgstr "Өзіңіздікін қосу"
+msgstr "Кеңейтуіңізді қосу"
 
 #: sweettooth/context_processors.py:9 extensions-web-domain-django:1
 msgid "Installed extensions"
@@ -269,18 +270,18 @@ msgstr "Демеушілік етудің қолдау көрсетілмейт�
 #: sweettooth/extensions/models.py:197 extensions-web-domain-django:1
 #, python-format
 msgid "You can not specify more than 3 values for donation type \"%s\""
-msgstr "\"%s\" демеушілік түрі үшін 3-тен көп мән көрсете алмайсыз"
+msgstr "«%s» демеушілік түрі үшін 3-тен көп мән көрсете алмайсыз"
 
 #: sweettooth/extensions/models.py:203 extensions-web-domain-django:1
 #, python-format
 msgid "At least one value must be specified for donation type \"%s\""
-msgstr "\"%s\" демеушілік түрі үшін кем дегенде бір мән көрсетілуі керек"
+msgstr "«%s» демеушілік түрі үшін кем дегенде бір мән көрсетілуі керек"
 
 #: sweettooth/extensions/models.py:210 extensions-web-domain-django:1
 #, python-format
 msgid "Value type must be string or list of strings for donation type \"%s\""
 msgstr ""
-"\"%s\" демеушілік түрі үшін мән түрі жол немесе жолдар тізімі болуы керек"
+"«%s» демеушілік түрі үшін мән түрі жол немесе жолдар тізімі болуы керек"
 
 #: sweettooth/extensions/models.py:471 extensions-web-domain-django:1
 msgid "Version name cannot be just spaces or dots."
@@ -291,8 +292,8 @@ msgid ""
 "Only alphanumeric characters (eng), spaces, and dots are allowed for version "
 "name."
 msgstr ""
-"Нұсқа аты үшін тек әріптік-сандық таңбалар (ағылш), бос орындар мен "
-"нүктелерге рұқсат етіледі."
+"Нұсқа атында тек латын әліпбиінің әріптерін, цифрларды, бос орындарды және "
+"нүктелерді қолдануға болады."
 
 #: sweettooth/extensions/serializers.py:101 extensions-web-domain-django:1
 msgid ""
@@ -311,8 +312,9 @@ msgid ""
 "I agree that a staff of extensions.gnome.org website may remove, modify or "
 "reassign maintainership of the extension uploaded by me"
 msgstr ""
-"Мен extensions.gnome.org сайтының қызметкерлері мен жүктеп салған кеңейтуді "
-"өшіруіне, өзгертуіне немесе қолдаушысын қайта тағайындауына келісемін"
+"Мен жүктеп салған кеңейтуді сүйемелдеу құқығын extensions.gnome.org "
+"сайтының қызметкерлері алып тастай алатынына, өзгерте алатынына немесе "
+"басқа адамға бере алатынына келісемін."
 
 #: sweettooth/extensions/serializers.py:120 extensions-web-domain-django:1
 msgid "The `uuid` field is missing in `metadata.json`"
@@ -364,9 +366,9 @@ msgid ""
 "href=\"%(login_url)s\">log in to GNOME Shell Extensions</a> in order to post "
 "a comment or report an error. You understand, right?"
 msgstr ""
-"Өкінішке орай, спамның алдын алу үшін пікір қалдыру немесе қате туралы "
-"хабарлау үшін сізден <a href=\"%(login_url)s\">GNOME Shell кеңейтулеріне "
-"кіруді</a> талап етеміз. Түсінесіз ғой, иә?"
+"Спамның алдын алу мақсатында пікір қалдыру немесе қате туралы хабарлау үшін "
+"<a href=\"%(login_url)s\">GNOME Shell кеңейтулері сайтына кіру</a> керек. "
+"Түсінікті ғой, иә?"
 
 #: sweettooth/extensions/templates/extensions/comments.html:22
 #: extensions-web-domain-django:1
@@ -376,7 +378,7 @@ msgstr "Пайдаланушылардың пікірлері"
 #: sweettooth/extensions/templates/extensions/comments.html:24
 #: extensions-web-domain-django:1
 msgid "Loading reviews…"
-msgstr "Пікірлерді жүктеу…"
+msgstr "Пікірлер жүктелуде…"
 
 #: sweettooth/extensions/templates/extensions/comments.html:3
 #: extensions-web-domain-django:1
@@ -404,23 +406,22 @@ msgid ""
 "A reviewer will review the extension you submitted to make sure there's "
 "nothing too dangerous. You'll be emailed the result of the review."
 msgstr ""
-"Рецензент сіз жіберген кеңейтуді ешқандай қауіпті нәрсе жоқтығына көз "
-"жеткізу үшін тексереді. Тексеру нәтижесі сізге электрондық пошта арқылы "
-"жіберіледі."
+"Тексеруші сіз жіберген кеңейтуде қауіпті әрекеттердің бар-жоғын "
+"тексереді. Тексеру нәтижесін электрондық пошта арқылы аласыз."
 
 #: sweettooth/extensions/templates/extensions/detail.html:113
 #: sweettooth/extensions/templates/extensions/detail_edit.html:7
 #: extensions-web-domain-django:1
 msgid "Comments are disabled for this extension."
-msgstr "Бұл кеңейту үшін пікірлер сөндірілген."
+msgstr "Бұл кеңейтуге пікір қалдыру өшірілген."
 
 #: sweettooth/extensions/templates/extensions/detail.html:21
 #: extensions-web-domain-django:1
 #, python-format
 msgid "%(downloads)s download"
 msgid_plural "%(downloads)s downloads"
-msgstr[0] "%(downloads)s жүктеме"
-msgstr[1] "%(downloads)s жүктеме"
+msgstr[0] "%(downloads)s рет жүктелген"
+msgstr[1] "%(downloads)s рет жүктелген"
 
 #: sweettooth/extensions/templates/extensions/detail.html:21
 #: extensions-web-domain-django:1
@@ -441,7 +442,7 @@ msgstr "Орнату"
 #: sweettooth/extensions/templates/extensions/detail.html:46
 #: extensions-web-domain-django:1
 msgid "Upgrade this extension"
-msgstr "Бұл кеңейтуді жаңғырту"
+msgstr "Бұл кеңейтуді жаңарту"
 
 #: sweettooth/extensions/templates/extensions/detail.html:47
 #: extensions-web-domain-django:1
@@ -456,12 +457,12 @@ msgstr "Бұл кеңейтуді өшіру"
 #: sweettooth/extensions/templates/extensions/detail.html:75
 #: extensions-web-domain-django:1
 msgid "Extension Homepage"
-msgstr "Кеңейтудің үй беті"
+msgstr "Кеңейтудің басты беті"
 
 #: sweettooth/extensions/templates/extensions/detail.html:81
 #: extensions-web-domain-django:1
 msgid "Session Mode(s)"
-msgstr "Сеанс режим(дер)і"
+msgstr "Сеанс режимдері"
 
 #: sweettooth/extensions/templates/extensions/detail.html:82
 #: extensions-web-domain-django:1
@@ -471,7 +472,7 @@ msgstr "Бұл кеңейту экран құлыптаулы болғанда �
 #: sweettooth/extensions/templates/extensions/detail.html:82
 #: extensions-web-domain-django:1
 msgid "Unlock Dialog"
-msgstr "Құлпын ашу сұхбат терезесі"
+msgstr "Құлыпты ашу сұхбат терезесі"
 
 #: sweettooth/extensions/templates/extensions/detail.html:86
 #: extensions-web-domain-django:1
@@ -511,10 +512,9 @@ msgid ""
 "be uploaded using the same form. Once your extension has been reviewed you "
 "will be notified of the result by e-mail."
 msgstr ""
-"Кеңейтуіңізді тексеруге жіберу үшін Zip файлын жүктеп салыңыз. Кейінгі "
-"нұсқаларды да осы пішін арқылы жүктеп салуға болады. Кеңейтуіңіз "
-"тексерілгеннен кейін нәтижесі туралы электрондық пошта арқылы хабардар "
-"боласыз."
+"Кеңейтуіңізді тексеруге жіберу үшін ZIP файлын жүктеп салыңыз. Кейінгі "
+"нұсқаларды да осы форма арқылы жүктеп салуға болады. Тексеру нәтижесі "
+"электрондық пошта арқылы хабарланады."
 
 #: sweettooth/extensions/templates/extensions/upload.html:17
 #: extensions-web-domain-django:1
@@ -535,8 +535,8 @@ msgid ""
 "preparing it for upload."
 msgstr ""
 "Егер бұл сіздің алғашқы кеңейтуіңіз болса, кеңейтуді жасау және оны жүктеп "
-"салуға дайындау нұсқаулары үшін <a href=\"%(url)s\">gjs.guide</a> сайтындағы "
-"құжаттаманы қараңыз."
+"салуға дайындау нұсқаулары үшін <a href=\"%(url)s\">gjs.guide</a> "
+"сайтындағы құжаттаманы қараңыз."
 
 #: sweettooth/extensions/templates/extensions/upload.html:29
 #: extensions-web-domain-django:1
@@ -565,8 +565,8 @@ msgid ""
 "common packaging and review issues early."
 msgstr ""
 "Жүктеп салмас бұрын, дестелеу және тексеру кезінде жиі кездесетін "
-"мәселелерді алдын ала анықтау үшін Shexli статикалық анализаторын жергілікті "
-"түрде орындауға болады."
+"мәселелерді алдын ала анықтау үшін Shexli статикалық анализаторын "
+"жергілікті түрде орындауға болады."
 
 #: sweettooth/extensions/templates/extensions/upload.html:50
 #: extensions-web-domain-django:1
@@ -660,7 +660,7 @@ msgstr "Shexli ешқандай мәселе таппады."
 #: sweettooth/review/templates/review/review.html:154
 #: extensions-web-domain-django:1
 msgid "Shexli could not analyze this version."
-msgstr "Shexli бұл нұсқаны анализдей алмады."
+msgstr "Shexli бұл нұсқаны талдай алмады."
 
 #: sweettooth/review/templates/review/review.html:156
 #: extensions-web-domain-django:1
@@ -673,16 +673,16 @@ msgid ""
 "You can upload the next version by the <a href='https://extensions.gnome.org/"
 "upload/'>same form</a> you've posted this version."
 msgstr ""
-"Сіз келесі нұсқаны осы нұсқаны жариялаған <a href='https://"
-"extensions.gnome.org/upload/'>сол форма</a> арқылы жүктеп сала аласыз."
+"Келесі нұсқаны осы нұсқаны жіберген <a "
+"href='https://extensions.gnome.org/upload/'>форма</a> арқылы жүктеп сала "
+"аласыз."
 
 #: sweettooth/review/templates/review/review.html:76
 #: extensions-web-domain-django:1
 msgid ""
 "You can change the extension icon by clicking on the icon in your extension "
 "page."
-msgstr ""
-"Кеңейту таңбашасын кеңейту бетіндегі таңбашаға шерту арқылы өзгерте аласыз."
+msgstr "Кеңейту бетіндегі таңбашаны шертіп, оны өзгерте аласыз."
 
 #: sweettooth/review/templates/review/review.html:79
 #: extensions-web-domain-django:1
@@ -748,9 +748,9 @@ msgid ""
 "Shell integration that consists of two parts: browser extension and native "
 "host messaging application"
 msgstr ""
-"Осы сайт арқылы GNOME Shell кеңейтулерін басқару үшін екі бөліктен тұратын "
-"GNOME Shell интеграциясын орнатуыңыз керек: браузер кеңейтуі және негізгі "
-"хосттың хабарлама алмасу қолданбасы"
+"Осы сайт арқылы GNOME Shell кеңейтулерін басқару үшін GNOME Shell "
+"интеграциясының екі бөлігін де орнату керек: браузер кеңейтуін және "
+"жергілікті хосттың хабар алмасу қолданбасын"
 
 #: sweettooth/static/js/extensions.js:111 extensions-web-domain-djangojs:1
 msgid "Install GNOME Shell integration browser extension"
@@ -763,9 +763,7 @@ msgstr "Браузер кеңейтуін орнату үшін осы жерд�
 #: sweettooth/static/js/extensions.js:114 extensions-web-domain-djangojs:1
 #, javascript-format
 msgid "See %swiki page%s for native host connector installation instructions"
-msgstr ""
-"Негізгі хосттың байланыстыратын сызығын орнату нұсқаулары үшін %swiki "
-"бетін%s қараңыз"
+msgstr "Жергілікті хост коннекторын орнату жолын %swiki беті%s арқылы біліңіз"
 
 #: sweettooth/static/js/extensions.js:123 extensions-web-domain-djangojs:1
 msgid ""
@@ -773,10 +771,9 @@ msgid ""
 "the interface may be disabled. See <a href=\"/about/#no-detection\">our "
 "troubleshooting entry</a> for more information."
 msgstr ""
-"Біз бұл жүйеде жұмыс істеп тұрған GNOME көшірмесін анықтай алмадық, "
-"сондықтан интерфейстің кейбір бөліктері сөндірілуі мүмкін. Қосымша ақпарат "
-"алу үшін <a href=\"/about/#no-detection\">ақаулықтарды жою жазбамызды</a> "
-"қараңыз."
+"Бұл жүйеде жұмыс істеп тұрған GNOME данасы табылмады, сондықтан "
+"интерфейстің кейбір бөліктері сөндірілуі мүмкін. Толығырақ <a href=\""
+"/about/#no-detection\">ақаулықтарды жою бөлімінен</a> қараңыз."
 
 #: sweettooth/static/js/extensions.js:136 extensions-web-domain-djangojs:1
 msgid "GNOME Shell Extensions cannot list your installed extensions."
@@ -792,7 +789,7 @@ msgstr "Аты"
 
 #: sweettooth/static/js/fsui.js:41 extensions-web-domain-djangojs:1
 msgid "Recent"
-msgstr "Жақындағы"
+msgstr "Соңғылары"
 
 #: sweettooth/static/js/fsui.js:42 extensions-web-domain-djangojs:1
 msgid "Downloads"
@@ -800,11 +797,11 @@ msgstr "Жүктеп алулар"
 
 #: sweettooth/static/js/fsui.js:43 extensions-web-domain-djangojs:1
 msgid "Popularity"
-msgstr "Танымалдылығы"
+msgstr "Танымалдық"
 
 #: sweettooth/static/js/fsui.js:44 extensions-web-domain-djangojs:1
 msgid "Relevance"
-msgstr "Сәйкестігі"
+msgstr "Сәйкестік"
 
 #: sweettooth/static/js/fsui.js:74 extensions-web-domain-djangojs:1
 msgid "Sort by"
@@ -818,7 +815,7 @@ msgstr "Авторы"
 #: sweettooth/static/js/templates/extensions/comments_list.mst:21
 #: extensions-web-domain-djangojs:1
 msgid "Show more reviews"
-msgstr "Көбірек пікір көрсету"
+msgstr "Қосымша пікірлерді көрсету"
 
 #: sweettooth/static/js/templates/extensions/comments_list.mst:25
 #: extensions-web-domain-djangojs:1
@@ -833,4 +830,4 @@ msgstr "Жүйелік кеңейту"
 #: sweettooth/static/js/templates/extensions/uninstall.mst:1
 #: extensions-web-domain-djangojs:1
 msgid "You uninstalled"
-msgstr "Сіз өшірдіңіз"
+msgstr "Кеңейтуді өшірдіңіз"
