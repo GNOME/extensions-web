@@ -1,6 +1,7 @@
 import json
 import os.path
 import tempfile
+from datetime import timedelta
 from io import BytesIO
 from typing import Any
 from unittest import mock
@@ -16,12 +17,14 @@ from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import Client, TestCase, TransactionTestCase
 from django.test.utils import override_settings
 from django.urls import reverse
+from django.utils import timezone
 from PIL import Image
 from rest_framework.test import APITransactionTestCase
 
 from sweettooth.extensions import models, views
 from sweettooth.extensions.admin import ExtensionVersionAdmin
 from sweettooth.extensions.documents import ExtensionDocument
+from sweettooth.extensions.serializers import ExtensionUploadSerializer
 from sweettooth.testutils import (
     BasicAPIUserTestCase,
     BasicUserTestCase,
@@ -723,6 +726,74 @@ class UploadAPITest(
             response.data[0],
         )
         self.assertEqual(extension.versions.count(), 1)
+
+    def create_extension(self, uuid, status, age=timedelta()):
+        metadata = {
+            "uuid": uuid,
+            "name": "Existing Extension",
+            "description": "Uploaded before",
+            "shell-version": ["45"],
+        }
+        extension = models.Extension.objects.create_from_metadata(
+            metadata, creator=self.user
+        )
+        models.ExtensionVersion.objects.create(
+            extension=extension, metadata=metadata, status=status
+        )
+        models.Extension.objects.filter(pk=extension.pk).update(
+            created=timezone.now() - age
+        )
+        return extension
+
+    def test_new_uploader_cannot_add_second_extension_within_a_week(self):
+        for status in (models.STATUS_UNREVIEWED, models.STATUS_REJECTED):
+            with self.subTest(status=status):
+                previous = self.create_extension(
+                    "previous@example.com", status, age=timedelta(days=6)
+                )
+
+                response = self.upload_file("SimpleExtension", add_extension_js=True)
+
+                self.assertEqual(response.status_code, 400)
+                self.assertEqual(
+                    response.data[0],
+                    ExtensionUploadSerializer.NEW_EXTENSION_TOO_FAST_ERROR,
+                )
+                with self.assertRaises(models.Extension.DoesNotExist):
+                    models.Extension.objects.get(uuid="test-extension@mecheye.net")
+
+                previous.delete()
+
+    def test_new_uploader_can_add_extension_after_a_week(self):
+        self.create_extension(
+            "previous@example.com", models.STATUS_UNREVIEWED, age=timedelta(days=8)
+        )
+
+        response = self.upload_file("SimpleExtension", add_extension_js=True)
+
+        self.assertEqual(response.status_code, 201)
+
+    def test_new_uploader_can_update_recent_extension(self):
+        extension = self.create_extension(
+            "test-extension@mecheye.net", models.STATUS_UNREVIEWED
+        )
+
+        response = self.upload_file("SimpleExtension", add_extension_js=True)
+
+        self.assertEqual(response.status_code, 201)
+        self.assertEqual(extension.versions.count(), 2)
+
+    def test_uploader_with_approved_extension_can_add_extensions(self):
+        for status in (models.STATUS_ACTIVE, models.STATUS_INACTIVE):
+            with self.subTest(status=status):
+                self.create_extension("approved@example.com", status)
+                self.create_extension("recent@example.com", models.STATUS_UNREVIEWED)
+
+                response = self.upload_file("SimpleExtension", add_extension_js=True)
+
+                self.assertEqual(response.status_code, 201)
+
+                models.Extension.objects.filter(creator=self.user).delete()
 
 
 class ExtensionVersionTest(BasicUserTestCase, TestCase):
